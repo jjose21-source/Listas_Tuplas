@@ -1,6 +1,8 @@
 // Listas
 
-console.log("LISTAS ----------------------------------------------")
+console.log("##########")
+console.log("# LISTAS #")
+console.log("##########")
 console.log()
 
 // 1
@@ -47,7 +49,9 @@ console.log()
 
 // Tuplas
 
-console.log("TUPLAS ---------------------------------------------")
+console.log("##########")
+console.log("# TUPLAS #")
+console.log("##########")
 console.log()
 
 // 1
